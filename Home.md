@@ -19,7 +19,7 @@ Welcome to the Prague-Bootstrap wiki!
 16.  Выставки и события(в NTK в том числе)
 17.  Online доступ к книгам библиотеки и загрузка на 14 дней http://site.ebrary.com/lib/techlib/search.action
 
-Прага:
+# Прага
 
 ### Обмен валюты
 
